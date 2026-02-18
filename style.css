@@ -1,0 +1,179 @@
+/* Global Styles */
+html,
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: hidden; /* Allow vertical scroll, hide horizontal */
+  cursor: url("./images/pointer2.png"), auto;
+  font-family: "Inter", sans-serif;
+  background: #fff0f3;
+  color: #2b2d42;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Glass Background Layer */
+.glass-wrapper {
+  position: relative;
+  min-height: 100vh;
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Section Styles */
+section {
+  min-height: 100vh; /* Allow section to grow with content */
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px; /* Add more padding for better spacing */
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to bottom, #fff0f3, #ffb3c1);
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 6rem;
+  color: #c9184a;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #6e6e6e;
+}
+
+/* Buttons */
+.btn {
+  margin-top: 50px;
+  padding: 14px 45px;
+  border-radius: 50px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  transition: 0.4s ease;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background: #c9184a;
+  transform: scale(1.05);
+}
+
+/* Music Control Button */
+#music-control {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.5);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+#music-control:hover {
+  background: rgba(255, 255, 255, 0.8);
+  transform: scale(1.1);
+}
+
+/* Story Section */
+.story {
+  flex-direction: column;
+  background: #fff0f3;
+}
+
+.story p {
+  font-size: 1.8rem;
+  margin: 25px 0;
+  opacity: 0;
+}
+
+/* Final Section */
+.final {
+  background: #ffb3c1;
+}
+
+.final h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 5rem;
+  color: #7a1e2c;
+  opacity: 0;
+}
+
+/* Floating Hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  opacity: 0.7;
+  animation: floatUp linear forwards;
+  pointer-events: none; /* Make hearts unclickable so they don't block interaction */
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 0.8rem;
+  color: #6e6e73;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 3.5rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .story p {
+    font-size: 1.2rem;
+    margin: 15px 0;
+  }
+
+  .final h2 {
+    font-size: 3rem;
+  }
+
+  .btn {
+    padding: 12px 35px;
+    margin-top: 30px;
+  }
+}
